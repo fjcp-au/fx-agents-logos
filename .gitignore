@@ -1,0 +1,9 @@
+.microspace/mail
+.envrc
+tmp/
+worktrees/
+*.zip
+**/*.agent/conversation/
+**/*.agent/shells.json*
+**/*.agent/stopped.json*
+**/*.agent/reminders.json*
